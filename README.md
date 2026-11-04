@@ -26,7 +26,7 @@ This repository contains my  Python practice questions, solutions, and coding ex
 
 ## Technologies
 
-- **Language:** Python 
+- **Language:** Python
 - **Editor:** Visual Studio Code
 - **Version Control:** Git and GitHub
 
