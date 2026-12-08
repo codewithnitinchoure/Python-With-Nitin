@@ -39,7 +39,8 @@ Each solution represents a step toward becoming a better programmer.
 ## 🤝 Connect With Me
 
 - **GitHub:** [Nitin Choure](https://github.com/)
-
+- **Linkedin:** [Nitin Choure](www.linkedin.com/in/nitin-choure-a402aa372)
+**Gmail**[nitinchoure2006@gmail.com]
 ---
 
 *Learn. Code. Improve. Repeat. 🚀*
